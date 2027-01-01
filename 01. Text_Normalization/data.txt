@@ -1,4 +1,4 @@
-Machine learning is transforming the WORLD of technology! 
+@ $ Machine learning is transforming the WORLD of technology! 
 It helps computers learn from data, recognize patterns, and make predictions without being explicitly programmed. 
 I'm fascinated because models can improve over time—don't you think that's amazing? Neural networks, algorithms, and datasets work together to solve problems in healthcare, finance, education, and more.
  With careful training, a system may detect fraud, translate languages, or recommend music 😊. 
